@@ -8,10 +8,10 @@
 
 ## 📖 Le Projet
 
-**NIRD Vision** est une application web développée durant la **Nuit de l'Info 2025**. [cite_start]Elle répond au défi **UTOPIE 3D** tout en s'inscrivant pleinement dans le thème national du **Village Numérique Résistant (NIRD)**[cite: 8, 12].
+**NIRD Vision** est une application web développée durant la **Nuit de l'Info 2025**. Elle répond au défi **UTOPIE 3D** tout en s'inscrivant pleinement dans le thème national du **Village Numérique Résistant (NIRD)**.
 
 ### Le Problème
-[cite_start]Les établissements scolaires sont souvent contraints de jeter du matériel informatique fonctionnel à cause d'une simple pièce plastique cassée (charnière, bouton, support), faute de pièces détachées fournies par les fabricants ("Goliath")[cite: 10].
+Les établissements scolaires sont souvent contraints de jeter du matériel informatique fonctionnel à cause d'une simple pièce plastique cassée (charnière, bouton, support), faute de pièces détachées fournies par les fabricants ("Goliath").
 
 ### Notre Solution
 Une application d'aide à la décision qui permet de **visualiser**, **analyser** et **chiffrer** l'impression 3D de pièces de rechange. Elle prouve mathématiquement qu'imprimer une pièce de quelques grammes est plus rentable et écologique que le rachat de matériel neuf.
@@ -80,8 +80,8 @@ Pour tester l'application localement :
 
 1.  **Cloner le dépôt :**
     ```bash
-    git clone [https://github.com/sabar40/STL-Vision.git]
-    cd nird-vision-2025
+    git clone https://github.com/sabar40/STL-Vision.git
+    cd STL-Vision
     ```
 
 2.  **Installer les dépendances :**
